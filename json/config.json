@@ -9,6 +9,7 @@
     "guardarPreferencias": false,
     "retardoCarga": true,
     "widgetsAutomaticos": ["table", "list"],
+    "seccionesPlegables": false,
     "data": {
         "copyright": "Texto opcional que se muestra en 'Acerca de'. Déjalo vacío si no quieres que aparezca.",
         "logos": [
