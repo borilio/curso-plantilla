@@ -1,0 +1,56 @@
+{
+  "tituloGeneral": "Título del curso",
+  "descripcion": "Descripción del curso que aparece en el índice, debajo del título.",
+  "img": "img/banner.png",
+  "mostrarBloquesEnMenu": true,
+  "bloques": [
+    {
+      "id": "bloque-1",
+      "orden": 1,
+      "titulo": "Bloque 1",
+      "mostrarTitulo": true,
+      "descripcion": "Descripción del bloque",
+      "img": "",
+      "emoji": "📚",
+      "icon": "pi pi-book",
+      "color": "color-mix(in srgb, var(--p-primary-500) 10%, transparent)",
+      "expandible": true,
+      "contraido": false,
+      "habilitado": true,
+      "enConstruccion": false,
+      "visible": true,
+      "temas": [
+        {
+          "id": "primer-tema",
+          "orden": 1,
+          "titulo": "Primer tema",
+          "descripcion": "Descripción corta del tema",
+          "archivoMd": "01-primer-tema.md",
+          "img": "",
+          "emoji": "🚀",
+          "icon": "pi pi-angle-right",
+          "severity": "primary",
+          "outlined": false,
+          "habilitado": true,
+          "enConstruccion": false,
+          "visible": true
+        },
+        {
+          "id": "segundo-tema",
+          "orden": 2,
+          "titulo": "Segundo tema",
+          "descripcion": "Descripción corta del tema",
+          "archivoMd": "02-segundo-tema.md",
+          "img": "",
+          "emoji": "",
+          "icon": "pi pi-angle-right",
+          "severity": "primary",
+          "outlined": false,
+          "habilitado": true,
+          "enConstruccion": false,
+          "visible": true
+        }
+      ]
+    }
+  ]
+}

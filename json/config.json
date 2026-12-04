@@ -1,0 +1,91 @@
+{
+    "nombreCurso": "Curso Plantilla",
+    "preset": "MiPresetTeal",
+    "defaultThemeId": "hud",
+    "temasDisponibles": ["typora", "github-light", "hud", "retro", "github-dark", "github-sepia"],
+    "mostrarLigadurasFuentes": true,
+    "devMode": true,
+    "permitirCodigoFuente": true,
+    "guardarPreferencias": false,
+    "retardoCarga": true,
+    "widgetsAutomaticos": ["table", "list"],
+    "data": {
+        "copyright": "Texto opcional que se muestra en 'Acerca de'. Déjalo vacío si no quieres que aparezca.",
+        "logos": [
+            {
+                "img": "img/logo1.png",
+                "link": "https://www.ejemplo.com",
+                "alt": "Logo de ejemplo 1"
+            },
+            {
+                "img": "img/logo2.png",
+                "link": "https://www.ejemplo.com",
+                "alt": "Logo de ejemplo 2"
+            },
+            {
+                "img": "img/logo3.png",
+                "link": "https://www.ejemplo.com",
+                "alt": "Logo de ejemplo 3"
+            }
+        ]
+    },
+    "enlacesExternos": {
+        "texto": "Aquí se mostrarán todos los enlaces externos que usaremos durante el curso, tales como ejercicios, calendarios, plataforma educativa, plataforma de mensajería, etc.",
+        "enlaces": [
+            {
+                "icon": "pi pi-globe",
+                "desc": "Enlace básico (solo icono, texto y dirección)",
+                "href": "https://www.google.com/"
+            },
+            {
+                "icon": "pi pi-comment",
+                "desc": "Enlace con tooltip",
+                "descLarga": "Este texto sale al dejar el ratón encima del enlace (descLarga)",
+                "href": "https://discord.com/"
+            },
+            {
+                "icon": "pi pi-folder-open",
+                "desc": "Enlace con botón personalizado",
+                "descLarga": "El botón lleva su propio texto (botonText) e icono (botonIcon)",
+                "botonText": "Abrir en Drive",
+                "botonIcon": "pi pi-folder-open",
+                "href": "https://drive.google.com/"
+            },
+            {
+                "icon": "pi pi-envelope",
+                "desc": "Correo del profesor",
+                "descLarga": "Con mailto: se abre el programa de correo para escribir",
+                "botonText": "Escribir",
+                "botonIcon": "pi pi-envelope",
+                "href": "mailto:profesor@ejemplo.com"
+            },
+            {
+                "icon": "pi pi-download",
+                "desc": "Archivo para descargar",
+                "descLarga": "Ruta relativa a la carpeta descargas/ del curso",
+                "botonText": "Descargar",
+                "botonIcon": "pi pi-download",
+                "href": "descargas/LEEME.md"
+            },
+            {
+                "icon": "pi pi-ban",
+                "desc": "Enlace deshabilitado (disabled: true)",
+                "descLarga": "Tiene dirección, pero está deshabilitado a mano",
+                "href": "https://www.google.com/",
+                "disabled": true
+            },
+            {
+                "icon": "pi pi-clock",
+                "desc": "Enlace sin dirección (href vacío)",
+                "descLarga": "Sin dirección también sale deshabilitado: útil para algo que se publicará más adelante",
+                "href": ""
+            }
+        ]
+    },
+    "caducidad": {
+        "fecha": "2099-01-01",
+        "aviso": 30,
+        "mensajeAviso": "Los contenidos de este curso se cerrarán próximamente.",
+        "mensajeCerrado": "Lo sentimos, este curso ya no está disponible."
+    }
+}
