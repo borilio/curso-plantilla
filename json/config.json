@@ -1,8 +1,8 @@
 {
     "nombreCurso": "Curso Plantilla",
     "preset": "MiPresetTeal",
-    "defaultThemeId": "hud",
-    "temasDisponibles": ["typora", "github-light", "hud", "retro", "github-dark", "github-sepia"],
+    "defaultThemeId": "aula-dark",
+    "temasDisponibles": [],
     "mostrarLigadurasFuentes": true,
     "devMode": true,
     "permitirCodigoFuente": true,
