@@ -2,6 +2,7 @@
   "tituloGeneral": "Título del curso",
   "descripcion": "Descripción del curso que aparece en el índice, debajo del título.",
   "img": "img/banner.png",
+  "colorearImg": false,
   "mostrarBloquesEnMenu": true,
   "bloques": [
     {
