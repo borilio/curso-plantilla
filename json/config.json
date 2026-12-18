@@ -1,6 +1,7 @@
 {
     "nombreCurso": "Curso Plantilla",
     "preset": "MiPresetTeal",
+    "selectorPresets": false,
     "defaultThemeId": "aula-dark",
     "temasDisponibles": [],
     "mostrarLigadurasFuentes": true,
