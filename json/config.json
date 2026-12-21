@@ -92,6 +92,29 @@
             }
         ]
     },
+    "eventos": {
+        "mostrar": true,
+        "mostrarContadorEnBarra": true,
+        "texto": "Fechas importantes del curso.",
+        "lista": [
+            {
+                "titulo": "Evento con todos los campos",
+                "fecha": "2099-01-15",
+                "hora": "10:00",
+                "horaFin": "12:00",
+                "descripcion": "Sin hora, el evento es de todo el día",
+                "icon": "pi pi-pencil",
+                "enlaces": [
+                    { "desc": "Enlace con icono", "href": "https://www.google.com/", "icon": "pi pi-file" },
+                    { "desc": "Enlace sin icono", "href": "https://www.google.com/" }
+                ]
+            },
+            {
+                "titulo": "Evento básico (solo título y fecha)",
+                "fecha": "2099-01-31"
+            }
+        ]
+    },
     "caducidad": {
         "fecha": "2099-01-01",
         "aviso": 30,
